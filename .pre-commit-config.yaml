@@ -18,7 +18,7 @@ repos:
     -   id: shellcheck
         files: ^cron-scripts/.*\.sh$
 -   repo: https://github.com/scop/pre-commit-shfmt
-    rev: v3.14.1-1
+    rev: v3.15.0-1
     hooks:
     -   id: shfmt
         files: ^cron-scripts/.*\.sh$
